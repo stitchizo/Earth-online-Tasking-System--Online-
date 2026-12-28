@@ -1,0 +1,6 @@
+life_data.json
+life_data.json.tmp
+dist/
+build/
+*.spec
+__pycache__/
